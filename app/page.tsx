@@ -11,10 +11,13 @@ export default function Page() {
       <main className="mx-auto max-w-[46rem] px-6 py-12">
         {/* Header */}
         <header className="mb-12 border-b border-[#d4d4d4] pb-6">
-          <h1 className="mb-2 font-serif text-4xl font-normal text-[#1a1a1a] leading-tight">
-            Moliyili{" "}
-            <span className="text-xl text-[#5a6c7d] font-normal">(/mo-lee-YEE-lee/)</span>
-          </h1>
+          <div className="flex items-start justify-between mb-2">
+            <h1 className="font-serif text-4xl font-normal text-[#1a1a1a] leading-tight">
+              Moliyili{" "}
+              <span className="text-xl text-[#5a6c7d] font-normal">(/mo-lee-YEE-lee/)</span>
+            </h1>
+            <span className="text-xs text-[#72777d] mt-2">powered by nasari</span>
+          </div>
           <p className="text-base text-[#5a6c7d] italic">House of Knowledge</p>
         </header>
 
